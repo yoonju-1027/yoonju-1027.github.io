@@ -135,13 +135,12 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 @media(max-width:860px){#projects{padding-bottom:96px!important}#pl{margin-top:20px}#pl button{font-size:18px;padding:7px 0}#rc .rp{padding:26px 22px}#rc h3{max-width:70%}}
 </style>
 <style>
-/* 역량: 모눈종이 위에 찢어진 종이 세 칸 */
-#skills{--g:max(var(--x),(100vw - 1400px)/2);--b:#ededeb!important;background:repeating-linear-gradient(90deg,#0000 0 119px,#d9d9d6 119px 120px),repeating-linear-gradient(#0000 0 119px,#d9d9d6 119px 120px),#ededeb!important;grid-template-rows:auto auto 1fr;align-content:stretch!important;align-items:stretch;padding-bottom:0!important;overflow:visible}#skills.torn::after{background:#ededeb}#skills .T{margin-top:24px;margin-bottom:0}
-.sw{margin:6px calc(var(--g)*-1) 0;display:grid;filter:drop-shadow(0 -3px 5px #00000026)}.js .sw[data-r]{transform:none}
-#skills .sg{gap:0;align-items:stretch;-webkit-mask:var(--t1) 50% 0/max(100%,1500px) 58px no-repeat,linear-gradient(#000 0 0) 0 57px/100% 100% no-repeat;mask:var(--t1) 50% 0/max(100%,1500px) 58px no-repeat,linear-gradient(#000 0 0) 0 57px/100% 100% no-repeat}
-#skills .ss{background:#fff;box-shadow:none;padding:70px clamp(22px,2.7vw,42px) 52px}#skills .ss:nth-child(2){background:#e5e5e2}#skills .ss:nth-child(3){background:#d5d5d1}#skills .ss:first-child{padding-left:var(--g)}#skills .ss:last-child{padding-right:max(var(--g),88px)}
-#skills .nu{display:block;font-style:normal;font-size:clamp(52px,5vw,78px);font-weight:860;letter-spacing:-.075em;line-height:1;margin:0 0 8px -.04em}#skills .ss h3{font-size:clamp(24px,1.9vw,29px);font-weight:860;letter-spacing:-.06em;padding-bottom:12px;border-bottom:3px solid #161616}#skills .ss>div{border:0;padding:15px 0 0}#skills .ss h4{font-size:18px;font-weight:740}#skills .ss p{color:#3d3d3d}#skills .ss .lk{color:#565656}#skills .lk a:hover{background:#161616;color:#fff}
-@media(max-width:860px){#skills .sg{gap:0!important}#skills .ss,#skills .ss:first-child,#skills .ss:last-child{padding:34px var(--x) 36px}#skills .ss:first-child{padding-top:70px}#skills .T{margin-bottom:4px}}
+/* 역량: 이력과 같은 종이 박스 세 개, 글씨와 선도 이력과 같게 */
+#skills{--b:#ededeb!important;background:repeating-linear-gradient(90deg,#0000 0 119px,#d9d9d6 119px 120px),repeating-linear-gradient(#0000 0 119px,#d9d9d6 119px 120px),#ededeb!important;align-content:center;padding-bottom:84px}#skills.torn::after{background:#ededeb}#skills .T{margin:24px 0 30px -.03em}
+#skills .sg{gap:clamp(16px,1.7vw,26px)}#skills .ss{position:relative;background:linear-gradient(#fffb,#fffb),var(--rp) 30% 40%/240% auto,#fff;box-shadow:none;filter:drop-shadow(0 1px 1px #0002) drop-shadow(-10px 20px 20px #0000002b);padding:clamp(24px,3.4svh,34px) clamp(22px,2.3vw,36px)}
+#skills .ss h3{font-size:24px;font-weight:760;letter-spacing:-.045em;line-height:1.35;padding-bottom:9px;border-bottom:1px solid #161616}#skills .nu{position:absolute;right:clamp(22px,2.3vw,36px);top:calc(clamp(24px,3.4svh,34px) + 7px);font-style:normal;font-size:16px;line-height:1.5;color:#666;font-variant-numeric:tabular-nums}
+#skills .ss>div{border:0;padding:13px 0}#skills .ss>div+div{border-top:1px solid #dedede}#skills .ss>div:last-child{padding-bottom:0}#skills .ss h4{font-size:17px;font-weight:660;letter-spacing:-.03em;line-height:1.5}#skills .ss p{font-size:16px;line-height:1.55;color:#161616}#skills .ss .lk{font-size:15px;color:#666;margin-top:2px}#skills .lk a:hover{background:#161616;color:#fff}
+@media(max-width:860px){#skills .sg{gap:18px!important}#skills .T{margin-bottom:22px}}
 </style>
 <div id="mg" class="gh" aria-hidden="true"><svg width="20" height="25" viewBox="0 0 17 21"><path d="M1.5 1.5v15l3.8-3.5 2.6 6 2.8-1.2-2.6-5.9h5.2z" fill="#161616" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div><div id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <script>
