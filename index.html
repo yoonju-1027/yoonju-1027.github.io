@@ -185,6 +185,8 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;marg
 <style>/* 달력 제목: 스크롤에 맞춰 옆에서, 찢어진 종이 뒤에서 들어온다 */#cal{isolation:isolate}#ct .w{display:inline-block;white-space:nowrap}#ct i{display:inline-block;font-style:normal;will-change:transform}@media(min-width:861px){#ct .w{overflow:visible}}</style>
 <style>/* 달력: 중간 회색 바탕 */body #cal{--b:#a9a9a5!important;background:#a9a9a5!important;color:#161616}body #cal.torn::after{background:#a9a9a5}body #cal .kd{background:none;box-shadow:none}
 body #cal .lf header span,body #cal .gr span{color:#3a3a38}body #cal .gr div{color:#5f5f5c}body #cal .gr .ok,body #cal .gr .t{color:#161616!important}body #cal .gr .z{color:#fff!important}body #cal .gr .z::before{background:#161616!important}body #cal .dd b{background:#161616;color:#fff}</style>
+<style>/* 프로젝트 종이: 제목과 내용 사이를 띄우고, 여섯 장의 높이를 같게 */#rc .rp{display:flex;flex-direction:column}#rc .rp::before{content:"";position:static;order:1;flex:1 1 38px;min-height:38px;max-height:80px;background:none}#rc .rp>*{order:2}#rc .rp>h3{order:0;margin-bottom:0}#rc .ds{padding-bottom:26px}#rc .rd{padding-top:24px}
+@media(min-width:861px){#rc{align-items:stretch}#rc .rp{height:100%;box-sizing:border-box}#projects{padding-bottom:112px!important}}@media(max-width:860px){#rc .rp::before{flex:none;height:28px;min-height:0}}</style>
 <div id="mg" class="gh" aria-hidden="true"><svg width="20" height="25" viewBox="0 0 17 21"><path d="M1.5 1.5v15l3.8-3.5 2.6 6 2.8-1.2-2.6-5.9h5.2z" fill="#161616" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg></div><div id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <script>
 {
