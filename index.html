@@ -10,7 +10,7 @@
 <meta property="og:description" content="결산, 정산 자동화, 손익 분석, 외부감사 대응 경험을 정리했습니다.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='49' fill='%231b1b1b'/%3E%3Cpath d='m30 33 9 34 11-30 11 30 9-34M25 45h50M25 54h50' fill='none' stroke='%23e2f53d' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..700&family=Montserrat:wght@300;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..700&family=Montserrat:wght@300;500;600&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;600&display=swap">
 <style>
 :root{color-scheme:light;--k:#1b1b1b;--hl:#e2f53d;--ink:var(--k);--s:#5a5a5a;--l:#8d8d8d;--bg:#dcdcdc}
 html[data-c=w]{--bg:#f7f7f7;--l:#a3a3a3}html[data-c=k]{color-scheme:dark;--bg:#0c0c0c;--ink:#f5f5f3;--s:#b9b9b9;--l:#6f6f6f}
@@ -39,16 +39,21 @@ mark{color:inherit;background:none;position:relative;white-space:nowrap;z-index:
 </head>
 <body>
 <style>
-[data-p=home]{--hw:min(860px,64vw)}@media(max-width:940px){[data-p=home]{--hw:min(600px,100vw - 40px)}}[data-p=home] .w{width:var(--hw);display:flex;flex-direction:column;justify-content:center;min-height:100vh;min-height:100svh;padding:90px 0 40px}
-.hr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 40px;border-top:2px solid var(--k);margin-top:clamp(22px,3.4vw,46px);padding-top:clamp(14px,1.700vw,22px)}.hr p{font-size:clamp(16px,1.350vw,19px);font-weight:500}.hr nav{display:flex;flex-wrap:wrap;gap:0 clamp(16px,1.900vw,28px)}.hr nav a{display:flex;align-items:center;min-height:44px;font-weight:700;font-size:clamp(15px,1.250vw,17px);text-decoration:none}.hr nav a:hover{background:linear-gradient(var(--hl),var(--hl)) 0 64%/100% 13px no-repeat}
-.dw{position:absolute;left:50%;bottom:22px;width:48px;height:48px;margin-left:-24px;display:grid;place-items:center;animation:dw 2.200s ease-in-out infinite}.dw svg{width:26px;height:26px;fill:none;stroke:var(--k);stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round}@keyframes dw{50%{transform:translateY(8px)}}
-
-.wm{font:600 calc(var(--hw)/7.9)/.94 Archivo,Montserrat,sans-serif;font-stretch:125%;letter-spacing:-.035em;margin-left:-.03em;position:relative}
-.wm .r{display:flex;align-items:baseline;white-space:nowrap}.wm .r:nth-of-type(4){font-size:.915em;margin-top:.02em}
-.wm .r:nth-of-type(2){float:left;margin-right:.24em}.wm .r:nth-of-type(4){clear:left}
-@media(max-width:520px){.wm{font-size:calc((100vw - 40px)/6.300)}.wm .r:nth-of-type(2){float:none;margin:0}.wm .r:nth-of-type(4){font-size:.585em;margin-top:.1em}}
-.o{position:relative;flex:none;align-self:baseline;width:.71em;height:.71em;margin:0 .055em}.o>svg:last-child{display:block;width:100%;height:100%}
-.ring{position:absolute;inset:-16%;width:132%;height:132%;opacity:0;transform:rotate(-30deg) scale(.86);transition:.3s;pointer-events:none}a:hover .ring,a:focus-visible .ring{opacity:1;transform:none}
+.pg[data-p=home]{background:#f1f1ef;overflow:clip;--se:"Noto Serif KR","Nanum Myeongjo",Batang,serif}
+[data-p=home]>.w{position:relative;width:auto;margin:0;padding:0;height:100vh;height:100svh;min-height:600px;max-height:1100px}
+[data-p=home]>.w>*{position:absolute}
+.vn{left:2.4vw;top:32px;writing-mode:vertical-rl;transform:rotate(180deg);font:700 clamp(24px,2.1vw,36px)/1.1 Archivo,Montserrat,sans-serif;letter-spacing:-.02em}
+.cn{left:12vw;top:24px;display:grid}.cn a{font:600 clamp(18px,1.55vw,26px)/1.3 var(--se);letter-spacing:-.03em;text-decoration:none;min-height:38px;display:flex;align-items:center}.cn a::before{content:"";width:0;height:1.5px;background:currentColor;transition:.2s}.cn a:hover::before,.cn a:focus-visible::before{width:18px;margin-right:8px}
+.cf{left:32vw;top:24px;color:var(--s);font-size:clamp(14px,1vw,16px)}.cf h1{font:600 clamp(18px,1.55vw,26px)/38px var(--se);letter-spacing:-.03em;color:var(--k)}
+.hd{left:2.4vw;bottom:36px;font:600 clamp(30px,3.35vw,62px)/1.36 var(--se);letter-spacing:-.05em}
+.fig{left:33.5vw;bottom:15%;height:min(56%,33vw);width:auto;z-index:1}
+.sh{left:59vw;top:11%;width:37vw;height:110%;padding:clamp(20px,2.2vw,36px) clamp(22px,2.4vw,40px);background:#dcdcda;transform:rotate(2.6deg);transform-origin:0 0}
+.sh h2{font:600 clamp(32px,3.35vw,52px)/1.2 var(--se);letter-spacing:-.04em}.sh ol{list-style:none;margin:clamp(18px,4.4vh,48px) 0 0;padding:0}
+.sh li{display:grid;grid-template-columns:clamp(24px,2.6vw,40px) minmax(0,.8fr) minmax(0,1.45fr);align-items:baseline;gap:0 10px;min-height:clamp(88px,16.4vh,170px)}.sh i{font-size:13px;color:var(--s)}.sh b{font:600 clamp(17px,1.45vw,26px)/1.5 var(--se);letter-spacing:-.03em}.sh p{font-size:clamp(14px,1.1vw,19px);line-height:1.75;color:#444}
+@media(max-width:1000px){[data-p=home]>.w{height:auto;min-height:0;max-height:none;display:grid;grid-template-columns:auto 1fr auto;padding:22px 20px 0;column-gap:16px}[data-p=home]>.w>*{position:static}
+.vn{grid-row:1/3;font-size:22px}.cn{grid-column:3;grid-row:1/3;justify-items:end}.cn a{font-size:19px;min-height:44px}.cf{grid-column:2;grid-row:1;font-size:13px;line-height:1.6}.cf h1{line-height:1.5;padding-top:7px}.cf p{max-width:11em;margin-top:4px}
+.hd{grid-column:1/-1;font-size:clamp(30px,8.6vw,46px);margin-top:44px}.fig{grid-column:1/-1;width:min(74vw,340px);height:auto;margin:26px auto 0;position:relative}
+[data-p=home]>.w>.sh{grid-column:1/-1;order:9;width:calc(100% + 8px);height:auto;margin:34px 0 -26px 6px;padding:30px 22px 44px;transform:rotate(1.6deg)}.sh h2{font-size:34px}.sh li{min-height:0;padding:12px 0;grid-template-columns:22px 5.2em minmax(0,1fr)}}
 </style>
 <header class="top" id="top"><div class="w"><a href="#home">조윤주</a><nav aria-label="주요 메뉴"><a href="#career">이력</a><a href="#projects">프로젝트</a><a href="#skills">역량</a></nav><span class="no2" id="no" aria-hidden="true">01</span></div></header>
 <main>
@@ -83,7 +88,19 @@ input{width:100%;max-width:130px;height:44px;text-align:right;font:inherit;font-
 @media(max-width:520px){th,td{padding-inline:3px}td{font-size:14px}input{max-width:86px}}
 .em{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;margin-top:10px;color:var(--s);font-size:14px}.em a{text-decoration-thickness:1px}.em button{min-height:32px;padding:0 4px;font-size:13px;font-weight:500;background:none;color:var(--s);border-radius:4px}.em button:hover{color:var(--k);text-decoration:underline}
 </style>
-<section class="pg g on" data-p="home" data-l="financial accounting"><div class="w"><h1 class="wm"><span class="vh">조윤주 재무회계 포트폴리오</span><span class="r" aria-hidden="true">Y<span class="o"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#1b1b1b"/><circle cx="50" cy="50" r="38" fill="none" stroke="#dcdcdc" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/><path d="m30 33 9 34 11-30 11 30 9-34M25 45h50M25 54h50" fill="none" stroke="#dcdcdc" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="o"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="45.500" fill="none" stroke="#1b1b1b" stroke-width="7"/><path d="M50 15v7M50 78v7M15 50h7M78 50h7" fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/><path d="M50 50V27M50 50l17 10" fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/><circle cx="50" cy="50" r="5" fill="#1b1b1b"/></svg></span>NJU</span><span class="r" aria-hidden="true">CH<span class="o"><svg viewBox="0 0 100 100" aria-hidden="true" style="overflow:visible"><circle cx="47" cy="47" r="40" fill="none" stroke="#1b1b1b" stroke-width="13"/><path d="m78 78 21 21" fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M27 44a21 21 0 0 1 16-17" fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg></span></span><span class="r" aria-hidden="true">ACCOUNTING</span></h1><div class="hr"><p>맞는 숫자보다 <mark>왜 그 숫자인지</mark>를 먼저 찾습니다.</p><nav aria-label="메뉴"><a href="#career">이력</a><a href="#projects">프로젝트</a><a href="#skills">역량</a></nav></div><a class="dw" href="#career" aria-label="아래로 내려가기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7"/></svg></a></div></section>
+<section class="pg wh on" data-p="home" data-l="financial accounting"><div class="w"><p class="vn" aria-hidden="true">YOONJU CHO</p><nav class="cn" aria-label="메뉴"><a href="#career">이력</a><a href="#projects">프로젝트</a><a href="#skills">역량</a></nav><div class="cf"><h1>조윤주 <span>재무회계</span></h1><p>(주)동아닷컴 경영기획실 재무회계팀</p></div><div class="sh"><h2>Accounting</h2><ol><li><i>1</i><b>결산</b><p>월·기말 결산<br>명세서와 현금흐름표 작성</p></li><li><i>2</i><b>정산</b><p>PG·인앱결제 매출 정산<br>거래처 미수 관리</p></li><li><i>3</i><b>손익 분석</b><p>부서·사업별 손익 분석</p></li><li><i>4</i><b>감사 대응</b><p>외부감사 자료 준비와 대응</p></li></ol></div><svg class="fig" viewBox="0 0 380 450" role="img" aria-label="결산 장부를 쌓아 두고 앉아 노트북으로 일하는 사람 그림"><g fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<path d="M8 432H372"/>
+<path d="M62 400H212V432H62zM72 368H218V400H72zM58 336H206V368H58zM68 304H214V336H68z" fill="#fff"/><path d="M62 400h20v32H62zM58 336h20v32H58z" fill="#1b1b1b"/><path d="M92 368v32M88 304v32"/><path d="M104 409h46v14h-46zM112 377h46v14h-46zM100 345h46v14h-46z" fill="#fff"/><path d="M108 313h46v14h-46z" fill="#e2f53d"/>
+<path d="M196 304c12 34 16 66 17 104h30c4-46 6-88-2-122z" fill="#fff"/><path d="M212 406h32c4 8 34 8 40 26h-72c-3-8-3-18 0-26z" fill="#1b1b1b"/>
+<path d="M92 262c-6 20-4 36 4 42h112c10 0 14 6 16 16l4 88h31l2-114c0-22-12-34-34-34z" fill="#fff"/><path d="M228 390h32"/><path d="M228 406h32c4 8 34 8 40 26h-72c-3-8-3-18 0-26z" fill="#1b1b1b"/>
+<path d="M128 140h28v32h-28z" fill="#fff"/>
+<path d="M122 160c12 10 26 10 38 0 22 6 32 22 34 46l4 62H90c-10-48-6-96 32-108z" fill="#1b1b1b"/>
+<path d="M112 100c-6-42 16-64 48-62 26 2 42 18 42 40-20 4-38 0-48-10-2 20-8 30-16 38l0 26c-14 2-24-8-26-32z" fill="#1b1b1b"/><circle cx="106" cy="46" r="20" fill="#1b1b1b"/>
+<path d="M154 68c10 10 28 14 46 10l2 18 8 16-9 3c0 20-8 32-26 33-22 0-36-12-38-34 8-10 15-22 17-46z" fill="#fff"/><path d="M141 104c-12-6-16 16-2 18" fill="#fff"/><circle cx="184" cy="98" r="11" fill="#fff"/><path d="M173 97l-30 4"/><path d="M183 130q8 2 13-3"/>
+<path d="M214 256h94l28-82a6 6 0 0 0-6-8h-80a8 8 0 0 0-8 6z" fill="#fff"/><circle cx="284" cy="212" r="17"/><path d="m275 205 4 14 5-12 5 12 4-14M273 211h22"/><path d="M178 256H310v8H178z" fill="#1b1b1b"/>
+</g><circle cx="187" cy="98" r="2.6" fill="#1b1b1b"/><path d="M140 190c0 30 6 48 22 52l34 6" fill="none" stroke="#f1f1ef" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M194 243c10-6 22-6 30 2 4 5 0 9-6 9h-26z" fill="#fff" stroke="#1b1b1b" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"><path d="M42 92h14M49 85v14M232 60h13M34 176h12M34 183h12M262 112l10 10M272 112l-10 10"/></g></svg><p class="hd">맞는 숫자보다<br><mark>왜 그 숫자인지</mark>를<br>먼저 찾습니다.</p></div></section>
 <section class="pg wh" data-p="career" data-l="resume"><div class="w"><div class="rs"><div><h2 class="ko">안녕하세요,<br><mark>숫자의 이유를 찾는</mark><br>조윤주입니다.</h2><p class="em"><a href="mailto:gloria1027@naver.com">gloria1027@naver.com</a><button id="copy" type="button">복사</button></p><svg class="who" viewBox="0 0 560 650" role="img" aria-label="책상에서 긴 영수증에 형광펜을 칠하는 사람 그림"><g fill="none" stroke="#1b1b1b" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
 <path d="M352 392V282c0-34-16-52-44-52H222c-28 0-44 18-44 52v110" fill="#f7f7f7"/>
 <path d="M226 405h34l4 172h-32zM282 405h34l-4 172h-32z" fill="#f7f7f7"/><path d="M230 577h34l2 26c-14 6-44 6-58 2 0-14 8-20 22-28zM280 577h34c14 8 22 14 22 28-14 4-44 4-58-2z" fill="#1b1b1b"/>
