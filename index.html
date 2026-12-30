@@ -111,6 +111,10 @@ h2{font-weight:860;letter-spacing:-.075em;font-size:clamp(58px,9vw,158px);line-h
 <style>#up{border:1.500px solid #fff}[data-c=projects] #up{background:#fff;color:#1c1c1c;border-color:#1c1c1c}</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
 <style>/* 사원증 글씨만 블랙한산스. 굵기가 하나뿐이라 카드색 테두리로 획을 살짝 깎는다 */.ic b{-webkit-text-stroke:.034em #e3e2e9}.ic span{-webkit-text-stroke:.03em #e3e2e9}.ic{font-family:"Black Han Sans","Pretendard Variable",sans-serif}.ic b{font-weight:400;font-size:18.5cqw;letter-spacing:-.04em}#home .ic span,#home .ic span i{font-weight:400;letter-spacing:-.01em}#home .ic span{font-size:10cqw!important}</style>
+<style>/* 상단 메뉴: 글자가 한 자씩 굴러 올라가고 형광펜이 그어진다 */
+.top nav .m{position:relative;display:inline-flex;overflow:hidden;height:1.55em;line-height:1.55;padding:0 .38em;margin:0 -.38em}.top nav .m::before{content:"";position:absolute;inset:.06em 0;background:#f4c51f;transform:scaleX(0);transform-origin:100% 0;transition:transform .42s cubic-bezier(.6,0,.15,1)}
+.top nav .m i{position:relative;display:block;font-style:normal;transition:transform .5s cubic-bezier(.3,1.35,.4,1) calc(var(--n)*42ms)}.top nav .m i::after{content:attr(data-c);position:absolute;left:0;right:0;top:100%;text-align:center;font-weight:850;color:#1c1c1c}
+@media(hover:hover){.top nav a:hover .m::before{transform:none;transform-origin:0 0}.top nav a:hover .m i{transform:translateY(-100%)}}.top nav a:focus-visible .m::before{transform:none;transform-origin:0 0}.top nav a:focus-visible .m i{transform:translateY(-100%)}</style>
 <div id="wipe" class="torn" aria-hidden="true"></div>
 <script>
 {
@@ -165,5 +169,6 @@ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');i
 $('pl').onclick=e=>{const b=e.target.closest('button');if(b)scrollTo({top:pa[+b.dataset.k].getBoundingClientRect().top+scrollY-50,behavior:calm?'instant':'smooth'})};
 $('up').onclick=()=>scrollTo({top:0,behavior:calm?'instant':'smooth'});if(window.claude)$('up').style.bottom='104px';
 history.scrollRestoration='manual';scroll();const boot=()=>{const i=location.hash.slice(1);if(i&&$(fix(i))){jump(fix(i));if(i==='demo'&&!$('dlg').open)$('dlg').showModal()}};addEventListener('hashchange',boot);boot();document.fonts?.ready.then(()=>{if(location.hash.length>1&&$(fix(location.hash.slice(1))))jump(fix(location.hash.slice(1)))});
+$$('.top nav a').forEach(a=>{const s=a.textContent;a.setAttribute('aria-label',s);a.innerHTML='<span class="m" aria-hidden="true">'+[...s].map((c,i)=>`<i style="--n:${i}" data-c="${c}">${c}</i>`).join('')+'</span>'});
 }
 </script></body></html>
