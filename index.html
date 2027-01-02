@@ -189,6 +189,9 @@ body #cal .lf header span,body #cal .gr span{color:#3a3a38}body #cal .gr div{col
 @media(min-width:861px){#rc{align-items:stretch}#rc .rp{height:100%;box-sizing:border-box}#projects{padding-bottom:112px!important}}@media(max-width:860px){#rc .rp::before{flex:none;height:28px;min-height:0}}</style>
 <style>.gh{display:none!important}
 </style>
+<style>/* 페이지 경계: 둥근 모서리, 배경은 단색 */.cv1{--e:#ededeb}#cal{--e:#a9a9a5}#projects{--e:#1c1c1c}#skills{--e:#ededeb}#ft{--e:#1c1c1c}
+body .cv1,body #skills,body #projects,body #ft{background:var(--e)!important}
+body .torn.torn::before{display:none}body .torn.torn::after{-webkit-mask:none;mask:none;filter:none;background:var(--e);top:-43px;height:44px;border-radius:44px 44px 0 0}@media(max-width:860px){body .torn.torn::after{top:-31px;height:32px;border-radius:32px 32px 0 0}}</style>
 <div id="mg" hidden></div><div id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <script>
 {
